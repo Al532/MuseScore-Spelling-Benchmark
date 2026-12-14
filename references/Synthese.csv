@@ -1,0 +1,17 @@
+﻿mode;œuvre;notes;écarts standard;écarts fork;écarts Optimize;J standard;J fork;J Optimize
+Successif;Bach;1299;4;11;6;4;11;6
+Successif;Mozart;6673;142;124;128;142;124;132
+Successif;Schubert;1058;9;11;9;17;11;13
+Successif;Chopin;1460;88;64;103;89;64;104
+Successif;Debussy;2088;92;111;95;123;86;136
+Successif;Ravel;4393;396;807;470;609;783;715
+Successif;Prokofiev;4660;570;654;499;606;520;561
+Successif;TOTAL;21631;1301;1782;1310;1590;1599;1667
+Accords;Bach;1299;4;11;6;4;11;6
+Accords;Mozart;6673;142;116;128;142;106;132
+Accords;Schubert;1058;9;7;9;17;7;13
+Accords;Chopin;1460;88;63;103;89;61;104
+Accords;Debussy;2088;92;83;95;123;61;136
+Accords;Ravel;4393;396;376;470;609;364;715
+Accords;Prokofiev;4660;570;499;499;606;356;561
+Accords;TOTAL;21631;1301;1155;1310;1590;966;1667

@@ -1,0 +1,11 @@
+f7483e35e827b3f25edc46358a4088491438c65f  dom/spellingoptimizer.h
+31b26c74020e22871ef731bcf4e969a60fcb6940  dom/spellingoptimizer.cpp
+be99abbd0d59eb4dc3ef89ac40c0720a999d4118  dom/pitchspelling.h
+eae734702b2ba6a5591753a6c351c370b292e15a  dom/pitchspelling.cpp
+06af578983c254f480a0bfb74be03cceab44a246  dom/score.cpp
+fb09710a4874f88d478460d10078ad8961400f29  style/styledef.cpp
+MuseScore v4.7.8
+f8290a51fa8deb2ea71626d03f772dc9a4c9b365  engraving/dom/pitchspelling.cpp
+9af7b42a63295c6161aca5b7d8678d64eaad3a81  engraving/dom/score.cpp
+db6a2cfe6f64ae31199d503e8dfb0a247fa4ea21  engraving/editing/edit.cpp
+4cf8309b3bfa4a703548d1a9359c88f30088f137  engraving/dom/note.cpp

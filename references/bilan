@@ -1,0 +1,31 @@
+initial 10
+Standard0 1301 1590 0 0 1301 1590 0 517 784
+Standard1 1310 1667 0 0 1310 1667 0 440 870
+Base 1155 966 0 1851 1397 1142 0 474 923
+Centre-Identique 1155 966 0 1851 1341 1092 0 437 904
+Vote-Identique 1155 966 0 1851 1327 1065 0 386 941
+Centre 1140 960 0 1744 1341 1092 0 437 904
+Vote 1159 969 0 1678 1310 1056 0 385 925
+Base-6 1061 911 0 1565 1182 1011 0 417 765
+Centre-Fixe 1061 911 0 1565 1108 946 0 367 741
+Vote-Fixe 1061 911 0 1565 1118 940 0 334 784
+Centre-6 1073 919 0 1496 1108 946 0 367 741
+Vote-6 1085 926 0 1424 1101 931 0 333 768
+nouveau 210
+Standard0 29897 36991 2 0 29897 36991 2 15965 13932
+Standard1 28099 38607 2 0 28099 38607 2 15121 12978
+Base 17727 16370 2 28828 24420 20054 2 11052 13368
+Centre-Identique 17727 16370 2 28828 21191 18098 2 10347 10844
+Vote-Identique 17727 16370 2 28828 20365 17320 2 9829 10536
+Centre 17248 16034 2 26826 21193 18101 2 10351 10842
+Vote 16945 15674 2 25935 20355 17314 2 9827 10528
+Base-6 19904 17733 2 28039 23995 20066 2 11268 12727
+Centre-Fixe 19904 17733 2 28039 22140 18550 2 10311 11829
+Vote-Fixe 19904 17733 2 28039 21449 17904 2 9907 11542
+Centre-6 19507 17367 2 27063 22140 18552 2 10315 11825
+Vote-6 19072 16882 2 25919 21418 17879 2 9888 11530
+Centre-Fixe Counter({-1: 143, 1: 36, 0: 31}) Counter({'Mozart': 70, 'Ravel': 21, 'Glinka': -1, 'Rachmaninoff': -3, 'Scriabin': -6, 'Debussy': -18, 'Brahms': -22, 'Balakirev': -37, 'Haydn': -78, 'Bach': -174, 'Beethoven': -221, 'Schumann': -243, 'Schubert': -324, 'Liszt': -354, 'Chopin': -465})
+Vote-Fixe Counter({-1: 155, 0: 29, 1: 26}) Counter({'Mozart': 41, 'Ravel': 38, 'Glinka': -4, 'Rachmaninoff': -7, 'Scriabin': -9, 'Debussy': -21, 'Brahms': -25, 'Balakirev': -51, 'Haydn': -92, 'Bach': -222, 'Schumann': -266, 'Schubert': -367, 'Beethoven': -417, 'Chopin': -546, 'Liszt': -598})
+Centre-Identique Counter({-1: 150, 1: 35, 0: 25}) Counter({'Ravel': 76, 'Mozart': 71, 'Glinka': -1, 'Scriabin': -6, 'Rachmaninoff': -6, 'Brahms': -50, 'Balakirev': -66, 'Debussy': -78, 'Haydn': -82, 'Bach': -159, 'Schumann': -255, 'Schubert': -338, 'Beethoven': -493, 'Liszt': -916, 'Chopin': -926})
+Vote-Identique Counter({-1: 164, 0: 26, 1: 20}) Counter({'Ravel': 81, 'Mozart': 43, 'Glinka': -4, 'Scriabin': -9, 'Rachmaninoff': -15, 'Brahms': -51, 'Balakirev': -76, 'Debussy': -84, 'Haydn': -93, 'Bach': -202, 'Schumann': -286, 'Schubert': -374, 'Beethoven': -737, 'Chopin': -1021, 'Liszt': -1227})
+Vote Counter({-1: 163, 0: 26, 1: 21}) Counter({'Ravel': 81, 'Mozart': 43, 'Glinka': -4, 'Scriabin': -9, 'Rachmaninoff': -15, 'Brahms': -51, 'Balakirev': -79, 'Debussy': -86, 'Haydn': -93, 'Bach': -203, 'Schumann': -286, 'Schubert': -372, 'Beethoven': -741, 'Chopin': -1022, 'Liszt': -1228})

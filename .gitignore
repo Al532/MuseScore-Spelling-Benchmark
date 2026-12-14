@@ -1,0 +1,16 @@
+__pycache__/
+*.whl
+large/Voix/
+large/Piano/MusicXML/
+large/Piano/Nouveau/
+large/Piano/Resultats/
+valid/*.in
+valid/*.out
+valid/val
+valid/std
+valid/buildlog
+valid/bilan
+valid/Validation.csv
+clean/
+*.pdf
+Choral.png

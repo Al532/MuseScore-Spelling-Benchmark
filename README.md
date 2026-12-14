@@ -12,7 +12,7 @@ bash valid/relancer.sh
 cmp valid/Validation.csv references/Validation.csv
 ```
 
-Utiliser `python3 corpus.py` pour le piano seul. Les partitions sont téléchargées localement depuis leurs sources. Les fichiers existants sont contrôlés par SHA-256. En cas de divergence, le programme s'arrête pour permettre une vérification de l'édition. Pour un contrôle sans accès réseau, lancer `python3 corpus.py --check --voix`.
+Utiliser `python3 corpus.py` pour le piano seul. Les 674 partitions sont incluses dans ce dépôt privé. Le script contrôle leurs empreintes SHA-256 et télécharge uniquement les fichiers manquants depuis leurs sources. En cas de divergence, le programme s'arrête pour permettre une vérification de l'édition. Pour un contrôle sans accès réseau, lancer `python3 corpus.py --check --voix`.
 
 | Lot | Fichiers | Attaques | Fonction |
 | --- | ---: | ---: | --- |
@@ -20,7 +20,7 @@ Utiliser `python3 corpus.py` pour le piano seul. Les partitions sont télécharg
 | Piano complémentaire | 210 | 552 921 | Validation séparée |
 | Bach et Monteverdi | 454 | 151 591 | Aperçus, moteur multiparties à développer |
 
-Une partition peut correspondre à un mouvement. Les 220 fichiers piano proviennent du [corpus ASAP](https://github.com/CPJKU/asap-dataset), sous CC BY-NC-SA 4.0. Voir [sources et limites](large/Piano/Source-ASAP.md) et [inventaire](large/Piano/Inventaire.csv). Le lot multiparties utilise la distribution music21 10.5.2 et les entrées retenues de [Voix.csv](large/Voix.csv). Les conditions varient selon les éditions, consulter [la notice](large/Licence-music21.txt). Aucun fichier de partition ou PDF de gravure n'est publié ici.
+Une partition peut correspondre à un mouvement. Les 220 fichiers piano proviennent du [corpus ASAP](https://github.com/CPJKU/asap-dataset), sous CC BY-NC-SA 4.0. Voir [sources et limites](large/Piano/Source-ASAP.md) et [inventaire](large/Piano/Inventaire.csv). Le lot multiparties utilise la distribution music21 10.5.2 et les entrées retenues de [Voix.csv](large/Voix.csv). Les conditions varient selon les éditions, consulter [la notice](large/Licence-music21.txt). Les partitions figurent dans `large/Piano/MusicXML/` et `large/Voix/`. Garder le dépôt privé tant que son historique contient les partitions. Les PDF de gravure restent locaux.
 
 ## Protocole
 

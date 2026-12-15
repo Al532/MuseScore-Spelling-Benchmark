@@ -1,0 +1,156 @@
+name: Context regression 2
+on:
+  push:
+    branches: ['bench/context-20261215-1797322330347']
+    paths: ['.github/workflows/context2.yml']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          set -e
+          python3 corpus.py --check --voix
+          cd valid
+          cat > ab.cpp <<'CPP'
+          #include "spellingoptimizer.cpp"
+          #include <iostream>
+          #include <map>
+          #include <set>
+          using namespace std;
+          using namespace mu::engraving;
+          using namespace mu::engraving::spelling;
+          Spelling test(Event e, Settings s, Context &ctx,int mode){
+           if(!mode || ctx.previous.empty())return optimize({e},s,ctx)[0];
+           auto &p=ctx.previous.front();
+           bool same=e.notes.size()>1&&p.key==e.key&&p.notes.size()==e.notes.size()&&equal(e.notes.begin(),e.notes.end(),p.notes.begin(),[](auto a,auto b){return a.pitch==b.pitch;});
+           set<int> seen,pc;
+           if(mode>=2)for(auto &h:ctx.previous){
+            if(h.key!=e.key)break;
+            for(auto n:h.notes)if(pc.insert(residue(n.tpc)).second&&readability(n.tpc,s))seen.insert(n.tpc);
+           }
+           bool relevant=false;
+           for(auto n:e.notes)for(int t:seen)if(residue(t)==residue(n.tpc))relevant=true;
+           bool rep=same&&(mode==1||mode==4||mode==5);
+           if(!rep&&!relevant)return optimize({e},s,ctx)[0];
+           auto l=candidates(e,s,Search::AUTOMATIC);
+           if(s.forbidDoubles){
+            auto u=s;u.forbidDoubles=false;
+            for(auto c:candidates(e,u,Search::AUTOMATIC).choices){
+             bool dbl=false,ok=true;
+             for(int t:c.tpcs)if(t<7||t>26){dbl=true;ok&=seen.count(t)>0;}
+             if(dbl&&(ok||(rep&&c.tpcs==original(p))))l.choices.push_back(c);
+            }
+           }
+           addVotes(l,{e},0,ctx);addHorizontalCost(l,e,ctx,s);addContext(l,e,ctx,s);
+           for(auto &c:l.choices){
+            set<int> used,classes;
+            for(int t:c.tpcs)classes.insert(residue(t));
+            for(size_t j=0;j<c.tpcs.size();j++){
+             int t=c.tpcs[j];
+             if(rep&&t!=p.notes[j].tpc)c.cost.melody+=2.2;
+             if(seen.count(t)&&used.insert(t).second)c.cost.melody-=readability(t,s)*(classes.size()==1?1.:.5)*((mode==2||mode==4)?.5:1.);
+            }
+           }
+           return min_element(l.choices.begin(),l.choices.end(),[](auto&a,auto&b){return a.cost<b.cost;})->tpcs;
+          }
+          struct N{int m,r,id,tie,t;};
+          struct G{int b,v,o,cut,k;vector<N>ns;};
+          int main(){
+           int size;while(cin>>size){
+           vector<G>a(size);int mx=0;
+           for(auto &g:a){int n;cin>>g.b>>g.v>>g.o>>g.cut>>g.k>>n;g.ns.resize(n);
+           for(auto&q:g.ns){int x;cin>>q.m>>q.r>>q.id>>q.tie>>q.t;for(int z=0;z<5;z++)cin>>x;mx=max(mx,q.id);}}
+           if(!cin)return 2;
+           for(int jazz:{1,0}){
+           Settings s{bool(jazz),bool(jazz)};
+           vector<int> ref;
+           for(auto&g:a)for(auto q:g.ns)if(!q.tie)ref.push_back(q.r);
+           vector<int>base[3];
+           for(int mode=0;mode<6;mode++){
+           vector<int>res[3],raw(mx+1);
+           for(int live:{1,0}){
+           map<int,vector<pair<int,Event>>> hist;
+           for(auto&g:a){
+           Context ctx;auto&hs=hist[g.v];for(auto it=hs.rbegin();it!=hs.rend()&&it->first>=g.b-1;it++)ctx.previous.push_back(it->second);
+           Event e{Key(g.k),{}};bool held=any_of(g.ns.begin(),g.ns.end(),[](auto q){return q.tie;});
+           for(auto q:g.ns)if(!q.tie){
+           e.notes.push_back({q.m,q.t});if(held)continue;
+           bool octave=all_of(e.notes.begin(),e.notes.end(),[&](auto x){return x.pitch%12==q.m%12;});
+           for(auto&x:e.notes)x.fixed=octave&&(&x!=&e.notes.back());
+           auto y=test(e,s,ctx,mode);int j=0;for(auto&x:e.notes){x.tpc=y[j++];x.fixed=false;}
+           }
+           int j=0;Event h{e.key,{}};
+           for(auto q:g.ns){
+           if(!q.tie){int t=e.notes[j++].tpc;res[live?0:1].push_back(t);if(!live)raw[q.id]=t;}
+           h.notes.push_back({q.m,live?q.r:raw[q.id]});}
+           if(!g.o)hs.push_back({g.b,h});
+           }}
+           map<pair<int,int>,vector<pair<int,Event>>> phrases;
+           for(int i=0;i<size;i++){auto&g=a[i];Event e{Key(g.k),{}};for(auto q:g.ns)if(!q.tie)e.notes.push_back({q.m,raw[q.id]});if(!e.notes.empty())phrases[{g.v,g.cut}].push_back({i,e});}
+           vector<Spelling> out(size);
+           for(auto&[k,v]:phrases){vector<Event> ev;for(auto&z:v)ev.push_back(z.second);auto path=optimizeGlobal(ev,s);int j=0;for(auto&z:v)out[z.first]=path[j++];}
+           for(auto&v:out)for(int t:v)res[2].push_back(t);
+           for(int stage=0;stage<3;stage++){
+           auto&r=res[stage];if(!mode)base[stage]=r;
+           if(r.size()!=ref.size())return 3;
+           int err=0,gain=0,loss=0,change=0,bc=0,cb=0;
+           for(size_t j=0;j<r.size();j++){int b=base[stage][j];bool x=b!=ref[j],y=r[j]!=ref[j];err+=y;gain+=x&&!y;loss+=!x&&y;change+=b!=r[j];bc+=!x&&ref[j]==14&&r[j]==26;cb+=x&&!y&&ref[j]==26&&b==14;}
+           cout<<jazz<<" "<<mode<<" "<<stage<<" "<<ref.size()<<" "<<err<<" "<<gain<<" "<<loss<<" "<<change<<" "<<bc<<" "<<cb<<"\n";
+           }
+           }}}
+          }
+          CPP
+          cat > ab.py <<'PY'
+          exec(open('arm.py').read().split('from bisect')[0])
+          from bisect import bisect_right
+          import zipfile,io,multiprocessing,traceback
+          def one(path):
+           try:
+            buf=io.StringIO()
+            if path.suffix=='.mxl':
+             with zipfile.ZipFile(path) as z:root=ET.fromstring(z.read(next(n for n in z.namelist() if n.endswith('.xml') and not n.startswith('META-INF'))))
+            else:root=ET.parse(path).getroot()
+            parts=root.findall('part')
+            assert parts
+            for part in parts:
+             doc=ET.Element('score-partwise');doc.append(part)
+             for a in list(doc.iter('attributes')):
+              for t in a.findall('transpose'):a.remove(t)
+             with tempfile.TemporaryDirectory() as d:
+              p=Path(d)/'part.xml';ET.ElementTree(doc).write(p)
+              cuts.clear();ns=read_score(p)
+             if not ns:continue
+             st=standard(ns,'./std');ev=defaultdict(list)
+             for n in ns:ev[n.bar,n.pos,n.voice,n.order].append(n)
+             print(len(ev),file=buf)
+             for (b,pos,v,o),g in ev.items():
+              print(b,v,o,bisect_right(cuts[v],(b,pos))+bisect_right(cuts[0],(b,pos)),g[0].key,len(g),file=buf)
+              for n in g:print(n.midi,n.ref,n.chain,int(n.tied),*st[n.serial][0],*st[n.serial][1],file=buf)
+            r=subprocess.run(['./ab'],input=buf.getvalue(),text=True,capture_output=True,check=True)
+            assert r.stdout
+            return path.name,r.stdout
+           except Exception:
+            print('FAIL',path,traceback.format_exc(),flush=True);return path.name,''
+          for lot,files in [('V',sorted(Path('../large/Voix').glob('*.mxl'))),('P',sorted(Path('../large/Piano/MusicXML').glob('*.musicxml')))]:
+           totals=Counter();done=0
+           with multiprocessing.get_context('fork').Pool(4) as pool:
+            for name,data in pool.imap_unordered(one,files):
+             if not data:continue
+             done+=1
+             for line in data.splitlines():
+              j,m,s,*vals=map(int,line.split())
+              for i,x in enumerate(vals):totals[j,m,s,i]+=x
+           print('DONE',lot,done,len(files),flush=True)
+           for j in [1,0]:
+            for s in range(3):
+             for m in range(6):print('ROW',lot,j,s,m,*(totals[j,m,s,i] for i in range(7)),flush=True)
+          
+          PY
+          g++ -std=c++17 -O3 moteur/standard.cpp -o std
+          g++ -std=c++17 -O3 -I20261215 -Imoteur ab.cpp -o ab
+          python3 -u ab.py

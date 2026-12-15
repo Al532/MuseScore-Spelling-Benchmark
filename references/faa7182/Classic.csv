@@ -1,0 +1,877 @@
+﻿Étape;Fichier;Mesure;Voix;Armure;Avant;Après;Par_note;Rang_accord;Départ;Cible;Premier_choix_par_note;Écarts
+direct;001_Bach;22;1;7;2;2;2;0;B;A𝄪;C♭;1
+global;001_Bach;22;1;7;2;2;2;0;B;A𝄪;C♭;1
+direct;008_Bach;22;6;5;2;2;2;0;E;D𝄪;F♭;1
+global;008_Bach;22;6;5;2;2;2;0;E;D𝄪;F♭;1
+direct;023_Bach;82;6;5;2;2;2;0;E;D𝄪;F♭;1
+global;023_Bach;82;6;5;2;2;2;0;E;D𝄪;F♭;1
+direct;059_Balakirev;31;2;4;2;2;2;0;B;A𝄪;C♭;1
+direct;059_Balakirev;66;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+direct;059_Balakirev;68;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+direct;059_Balakirev;151;5;-6;1;2;2;0;D;E𝄫;C𝄪;1
+direct;059_Balakirev;211;5;1;2;2;2;3;B♯ E♯ A F♯;C F A F♯;C F;2
+direct;059_Balakirev;223;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+direct;059_Balakirev;224;5;-5;2;2;2;2;G B♭ F♭;G A♯ E;A♯ E;2
+direct;059_Balakirev;231;1;4;2;2;2;0;B♯ G♯ B♯;C G♯ C;C C;2
+direct;059_Balakirev;231;5;4;2;2;2;0;C D F;B♯ D E♯;B♯ E♯;2
+direct;059_Balakirev;233;1;4;2;2;2;0;B♯ G♯ B♯;C G♯ C;C C;2
+direct;059_Balakirev;234;1;-5;1;2;2;0;A;B𝄫;G𝄪;1
+direct;059_Balakirev;279;1;-5;2;2;2;0;D F A♭ D;E𝄫 F A♭ E𝄫;E𝄫 E𝄫;2
+direct;059_Balakirev;281;1;-5;2;2;2;0;A D♭ E♭ A;B𝄫 D♭ E♭ B𝄫;B𝄫 B𝄫;2
+direct;059_Balakirev;340;1;-5;3;3;3;0;A C♯ E A;B𝄫 D♭ E B𝄫;B𝄫 D♭ B𝄫;3
+global;059_Balakirev;31;2;4;2;2;2;0;B;A𝄪;C♭;1
+global;059_Balakirev;66;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+global;059_Balakirev;68;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+global;059_Balakirev;211;5;1;2;2;2;3;B♯ E♯ A F♯;C F A F♯;C F;2
+global;059_Balakirev;213;5;1;2;2;2;3;B♯ E♯ A F♯;C F A F♯;C F;2
+global;059_Balakirev;223;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+global;059_Balakirev;224;5;-5;2;2;2;2;G B♭ F♭;G A♯ E;A♯ E;2
+global;059_Balakirev;231;5;4;2;2;2;0;C D F;B♯ D E♯;B♯ E♯;2
+global;059_Balakirev;279;1;-5;2;2;2;0;D F A♭ D;E𝄫 F A♭ E𝄫;E𝄫 E𝄫;2
+global;059_Balakirev;296;5;-5;2;2;2;0;F♯ A C;G♭ B𝄫 C;G♭ B𝄫;2
+global;059_Balakirev;296;5;-5;2;2;2;0;B♭ B D;B♭ C♭ E𝄫;C♭ E𝄫;2
+global;059_Balakirev;340;1;-5;3;3;3;0;A C♯ E A;B𝄫 D♭ E B𝄫;B𝄫 D♭ B𝄫;3
+direct;062_Beethoven;48;5;-2;2;2;2;2;A♯ C♯ E G;B♭ D♭ E G;B♭ D♭;2
+direct;067_Beethoven;181;5;4;4;2;2;0;G C♯ G;F𝄪 C♯ F𝄪;F𝄪 F𝄪;2
+global;067_Beethoven;181;5;4;4;2;2;0;G C♯ G;F𝄪 C♯ F𝄪;F𝄪 F𝄪;2
+direct;072_Beethoven;12;6;-1;2;2;2;2;A♭ C♭ D F;G♯ B D F;G♯ B;2
+direct;072_Beethoven;173;6;-1;2;2;2;2;A♭ C♭ D F;G♯ B D F;G♯ B;2
+global;072_Beethoven;12;6;-1;2;2;2;2;A♭ C♭ D F;G♯ B D F;G♯ B;2
+direct;086_Beethoven;68;5;0;2;2;2;0;E♭ C E♭;D♯ C D♯;D♯ D♯;2
+direct;086_Beethoven;350;5;0;2;2;2;0;E♭ C E♭;D♯ C D♯;D♯ D♯;2
+global;086_Beethoven;68;5;0;2;2;2;0;E♭ C E♭;D♯ C D♯;D♯ D♯;2
+global;086_Beethoven;350;5;0;2;2;2;0;E♭ C E♭;D♯ C D♯;D♯ D♯;2
+direct;088_Beethoven;89;5;-1;1;2;2;0;F;E♯;G𝄫;1
+direct;090_Beethoven;95;1;6;4;2;2;0;G C♯ D♯ G;F𝄪 C♯ D♯ F𝄪;F𝄪 F𝄪;2
+global;090_Beethoven;95;1;6;4;2;2;0;G C♯ D♯ G;F𝄪 C♯ D♯ F𝄪;F𝄪 F𝄪;2
+direct;093_Beethoven;22;1;6;2;2;2;0;E;D𝄪;F♭;1
+direct;093_Beethoven;76;5;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;76;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;77;5;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;77;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;79;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;79;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;80;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;80;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;81;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;81;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;82;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;82;5;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;82;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;83;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;83;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;84;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;84;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;85;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;85;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;86;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;86;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;093_Beethoven;150;1;6;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+global;093_Beethoven;22;1;6;2;2;2;0;E;D𝄪;F♭;1
+global;093_Beethoven;23;5;6;2;2;2;0;E;D𝄪;F♭;1
+global;093_Beethoven;24;1;6;2;2;2;0;E;D𝄪;F♭;1
+global;093_Beethoven;26;5;6;2;2;2;0;E;D𝄪;F♭;1
+global;093_Beethoven;29;5;6;2;2;2;0;E;D𝄪;F♭;1
+global;093_Beethoven;74;1;6;2;2;5;2;E♯ B C𝄪 E♯;F B D F;G𝄫 D G𝄫;3
+global;093_Beethoven;79;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;80;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;80;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;81;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;81;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;82;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;82;5;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;82;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;83;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;83;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;84;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;84;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;85;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;85;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;86;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;86;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;093_Beethoven;150;1;6;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+global;094_Beethoven;85;1;-3;3;3;3;0;B D♯ F♯ A;C♭ E♭ G♭ A;C♭ E♭ G♭;3
+global;097_Beethoven;90;5;-3;2;2;2;2;G♭ C;F♯ B♯;F♯ B♯;2
+global;097_Beethoven;90;5;-3;2;2;2;2;G♭ C;F♯ B♯;F♯ B♯;2
+direct;099_Beethoven;101;1;1;2;2;2;2;E♯ G♯ B;F A♭ B;F A♭;2
+global;099_Beethoven;101;1;1;2;2;2;2;E♯ G♯ B;F A♭ B;F A♭;2
+direct;101_Beethoven;51;5;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;101_Beethoven;51;5;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;104_Beethoven;19;1;3;4;3;3;0;G E;F𝄪 D𝄪;F𝄪 F♭;2
+direct;104_Beethoven;71;1;2;2;2;2;0;B♭ G B♭;A♯ G A♯;A♯ A♯;2
+direct;104_Beethoven;79;5;-3;2;2;2;0;G;F𝄪;A𝄫;1
+direct;104_Beethoven;126;5;6;4;2;2;0;E G;D𝄪 F𝄪;D𝄪 F𝄪;2
+direct;104_Beethoven;145;5;6;3;3;4;3;D E♯ G♯ B;D F A♭ C♭;G𝄫 A♭ C♭;3
+global;104_Beethoven;19;1;3;4;3;3;0;G E;F𝄪 D𝄪;F𝄪 F♭;2
+global;104_Beethoven;79;5;-3;2;2;2;0;G;F𝄪;A𝄫;1
+global;104_Beethoven;126;5;6;4;2;2;0;E G;D𝄪 F𝄪;D𝄪 F𝄪;2
+global;104_Beethoven;145;5;6;3;3;4;3;D E♯ G♯ B;D F A♭ C♭;G𝄫 A♭ C♭;3
+direct;107_Beethoven;71;1;4;4;2;2;0;G C♯ G;F𝄪 C♯ F𝄪;F𝄪 F𝄪;2
+direct;112_Beethoven;7;5;4;2;2;2;2;C♯ E G A♯;D♭ E G B♭;D♭ B♭;2
+global;112_Beethoven;4;1;-5;3;3;3;0;D♯ F♯ A;E♭ G♭ B𝄫;E♭ G♭ B𝄫;3
+global;112_Beethoven;7;5;4;2;2;2;2;C♯ E G A♯;D♭ E G B♭;D♭ B♭;2
+direct;113_Beethoven;89;2;-3;2;2;2;2;D E♯ G♯;D F A♭;F A♭;2
+direct;113_Beethoven;150;1;-3;2;2;2;2;C♯ E G A♯;D♭ E G B♭;D♭ B♭;2
+direct;115_Beethoven;33;1;-3;2;2;2;0;C♯ E C♯;D♭ E D♭;D♭ D♭;2
+direct;115_Beethoven;278;5;-3;3;3;3;0;B D♯ F♯ A;C♭ E♭ G♭ A;C♭ E♭ G♭;3
+global;115_Beethoven;33;1;-3;2;2;2;0;C♯ E C♯;D♭ E D♭;D♭ D♭;2
+global;115_Beethoven;278;5;-3;2;2;2;0;B E♭ F♯ A;C♭ E♭ G♭ A;C♭ G♭;2
+direct;118_Beethoven;7;2;-1;2;2;2;2;A♭ C♭ D;G♯ B D;G♯ B;2
+direct;118_Beethoven;7;6;-1;2;2;2;2;A♭ C♭ D;G♯ B D;G♯ B;2
+global;118_Beethoven;7;2;-1;2;2;2;2;A♭ C♭ D;G♯ B D;G♯ B;2
+global;118_Beethoven;7;2;-1;2;2;2;2;A♭ C♭ D;G♯ B D;G♯ B;2
+global;118_Beethoven;58;1;-1;2;2;2;0;A♯ C♯ A♯;B♭ C♯ B♭;B♭ B♭;2
+direct;120_Beethoven;81;1;2;2;2;2;2;A♭ C♭ D F;G♯ B D F;G♯ B;2
+direct;122_Beethoven;48;2;-4;2;2;2;2;D G♯ B;D A♭ C♭;A♭ C♭;2
+direct;124_Beethoven;55;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;124_Beethoven;55;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;128_Chopin;121;1;-2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;128_Chopin;123;1;-2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;128_Chopin;123;1;-2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;128_Chopin;121;1;-2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;128_Chopin;123;1;-2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;128_Chopin;123;1;-2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;128_Chopin;205;6;-2;2;2;2;2;B♭ D♭ F♭;B♭ C♯ E;C♯ E;2
+direct;129_Chopin;70;1;-1;2;2;2;0;B D B;C♭ D C♭;C♭ C♭;2
+direct;129_Chopin;70;1;-1;2;2;2;0;F♯ D F♯;G♭ D G♭;G♭ G♭;2
+direct;129_Chopin;109;1;-1;2;2;2;2;B♭ E G B♭;A♯ E G A♯;A♯ A♯;2
+direct;129_Chopin;135;1;-1;2;2;2;2;E♭ F♯ A E♭;D♯ F♯ A D♯;D♯ D♯;2
+global;129_Chopin;70;1;-1;2;2;2;0;B D B;C♭ D C♭;C♭ C♭;2
+global;129_Chopin;70;1;-1;2;2;2;0;F♯ D F♯;G♭ D G♭;G♭ G♭;2
+global;129_Chopin;110;1;-1;2;2;2;0;G♭ B♭ G♭;F♯ B♭ F♯;F♯ F♯;2
+global;129_Chopin;115;1;-1;2;2;3;2;G♭ B E♭ G♭;F♯ B D♯ F♯;F♯ D♯ F♯;3
+global;129_Chopin;134;1;-1;3;3;3;0;C♭ E♭ G♭ C♭;B E♭ F♯ B;B F♯ B;3
+global;129_Chopin;135;1;-1;2;2;2;2;E♭ F♯ A E♭;D♯ F♯ A D♯;D♯ D♯;2
+direct;130_Chopin;212;1;-4;2;2;2;0;D♭ A♭ D♭;C♯ A♭ C♯;C♯ C♯;2
+direct;130_Chopin;226;1;-4;2;2;2;0;B♭ D B♭;A♯ D A♯;A♯ A♯;2
+global;130_Chopin;86;5;-4;2;2;2;2;E A♭ E;F♭ A♭ F♭;F♭ F♭;2
+global;130_Chopin;212;1;-4;2;2;2;0;D♭ A♭ D♭;C♯ A♭ C♯;C♯ C♯;2
+global;130_Chopin;226;1;-4;2;2;2;0;B♭ D B♭;A♯ D A♯;A♯ A♯;2
+direct;131_Chopin;169;5;-4;2;2;2;0;F D F;F C𝄪 F;E𝄫;1
+direct;131_Chopin;169;5;-4;2;2;2;0;D F;C𝄪 F;E𝄫;1
+direct;131_Chopin;169;5;-4;2;2;2;0;D F;C𝄪 F;E𝄫;1
+direct;131_Chopin;192;1;-4;2;2;2;0;E♭ C E♭;D♯ C D♯;D♯ D♯;2
+direct;131_Chopin;202;1;-4;2;2;3;2;A♭ B F A♭;G♯ B E♯ G♯;G♯ E♯ G♯;3
+global;131_Chopin;72;5;-4;3;3;3;0;A B D♯;B𝄫 C♭ E♭;B𝄫 C♭ E♭;3
+global;131_Chopin;72;5;-4;2;2;2;0;A♭ B D;A♭ C♭ E𝄫;C♭ E𝄫;2
+global;131_Chopin;169;5;-4;2;2;2;0;F D F;F C𝄪 F;E𝄫;1
+global;131_Chopin;169;5;-4;2;2;2;0;D F;C𝄪 F;E𝄫;1
+global;131_Chopin;169;5;-4;2;2;2;0;D F;C𝄪 F;E𝄫;1
+global;131_Chopin;192;1;-4;2;2;2;0;E♭ C E♭;D♯ C D♯;D♯ D♯;2
+global;131_Chopin;202;1;-4;3;3;4;3;A♭ C♭ F A♭;G♯ B E♯ G♯;G♯ B E♯ G♯;4
+direct;132_Chopin;76;1;3;2;2;2;0;A♯ C♯ G;A♯ C♯ F𝄪;A𝄫;1
+direct;132_Chopin;96;1;6;2;2;2;0;A♯ E A♯;A♯ D𝄪 A♯;F♭;1
+direct;132_Chopin;97;1;6;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+direct;132_Chopin;109;5;6;2;2;2;0;F B♭ D;E♯ A♯ D;E♯ A♯;2
+global;132_Chopin;76;1;3;2;2;2;0;A♯ C♯ G;A♯ C♯ F𝄪;A𝄫;1
+global;132_Chopin;96;1;6;2;2;2;0;A♯ E A♯;A♯ D𝄪 A♯;F♭;1
+global;132_Chopin;97;1;6;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+global;132_Chopin;101;5;6;4;2;2;0;G C♯ G;F𝄪 C♯ F𝄪;F𝄪 F𝄪;2
+global;132_Chopin;109;5;6;2;2;2;0;F B♭ D;E♯ A♯ D;E♯ A♯;2
+direct;135_Chopin;30;1;4;1;2;2;0;C𝄪;D;E𝄫;1
+direct;136_Chopin;26;1;-3;2;2;2;0;D♭ B♭ D♭;C♯ B♭ C♯;C♯ C♯;2
+direct;136_Chopin;29;5;-3;2;2;2;0;G;F𝄪;A𝄫;1
+direct;136_Chopin;29;5;-3;2;2;2;0;D;C𝄪;E𝄫;1
+direct;136_Chopin;34;1;-3;3;3;4;3;B E♯ G♯ B;C♭ F A♭ C♭;C♭ F A♭ C♭;4
+global;136_Chopin;26;1;-3;2;2;2;0;D♭ B♭ D♭;C♯ B♭ C♯;C♯ C♯;2
+global;136_Chopin;29;5;-3;2;2;2;0;G;F𝄪;A𝄫;1
+global;136_Chopin;29;5;-3;2;2;2;0;D;C𝄪;E𝄫;1
+global;137_Chopin;20;5;0;2;2;2;0;C♯ G♯ B;D♭ A♭ B;D♭ A♭;2
+direct;139_Chopin;14;5;4;2;2;2;0;E;D𝄪;F♭;1
+direct;139_Chopin;15;5;4;2;2;2;0;E;D𝄪;F♭;1
+direct;139_Chopin;16;5;4;2;2;2;0;B;A𝄪;C♭;1
+direct;139_Chopin;27;1;-4;2;2;2;0;A;G𝄪;B𝄫;1
+direct;139_Chopin;64;5;4;2;2;2;0;E;D𝄪;F♭;1
+direct;139_Chopin;65;5;4;2;2;2;0;E;D𝄪;F♭;1
+direct;139_Chopin;66;5;4;2;2;2;0;B;A𝄪;C♭;1
+direct;139_Chopin;67;5;4;2;2;2;0;B;A𝄪;C♭;1
+direct;139_Chopin;67;5;4;2;2;2;0;E;D𝄪;F♭;1
+direct;139_Chopin;68;5;4;2;2;2;0;B;A𝄪;C♭;1
+global;139_Chopin;14;5;4;2;2;2;0;E;D𝄪;F♭;1
+global;139_Chopin;15;5;4;2;2;2;0;E;D𝄪;F♭;1
+global;139_Chopin;16;5;4;2;2;2;0;B;A𝄪;C♭;1
+global;139_Chopin;27;1;-4;2;2;2;0;A;G𝄪;B𝄫;1
+global;139_Chopin;64;5;4;2;2;2;0;E;D𝄪;F♭;1
+global;139_Chopin;65;5;4;2;2;2;0;E;D𝄪;F♭;1
+global;139_Chopin;66;5;4;2;2;2;0;B;A𝄪;C♭;1
+global;139_Chopin;67;5;4;2;2;2;0;B;A𝄪;C♭;1
+global;139_Chopin;67;5;4;2;2;2;0;E;D𝄪;F♭;1
+global;139_Chopin;68;5;4;2;2;2;0;B;A𝄪;C♭;1
+direct;144_Chopin;1;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;1;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;2;1;2;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+direct;144_Chopin;2;5;2;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+direct;144_Chopin;2;1;2;4;4;4;0;B B;A𝄪 A𝄪;C♭ C♭;2
+direct;144_Chopin;2;5;2;4;4;4;0;B B;A𝄪 A𝄪;C♭ C♭;2
+direct;144_Chopin;3;1;2;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;144_Chopin;3;5;2;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;144_Chopin;4;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;4;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;4;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;4;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;4;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;4;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;23;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;24;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;24;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;43;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;144_Chopin;45;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;55;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;58;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;144_Chopin;63;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;144_Chopin;65;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;75;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;78;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;144_Chopin;83;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;144_Chopin;85;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;106;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;106;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;106;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;144_Chopin;106;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;1;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;1;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;2;1;2;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+global;144_Chopin;2;5;2;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+global;144_Chopin;2;1;2;4;4;4;0;B B;A𝄪 A𝄪;C♭ C♭;2
+global;144_Chopin;2;5;2;4;4;4;0;B B;A𝄪 A𝄪;C♭ C♭;2
+global;144_Chopin;3;1;2;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;144_Chopin;3;5;2;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;144_Chopin;4;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;4;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;4;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;4;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;4;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;4;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;23;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;24;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;24;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;43;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;144_Chopin;45;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;46;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;55;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;75;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;106;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;106;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;106;1;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;144_Chopin;106;5;2;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;148_Chopin;20;1;0;2;2;2;0;G♯ B G♯;A♭ B A♭;A♭ A♭;2
+direct;148_Chopin;22;1;0;2;2;2;0;E G E;F♭ G F♭;F♭ F♭;2
+global;148_Chopin;20;1;0;2;2;2;0;G♯ B G♯;A♭ B A♭;A♭ A♭;2
+global;148_Chopin;22;1;0;2;2;2;0;E G E;F♭ G F♭;F♭ F♭;2
+direct;151_Chopin;180;1;-4;2;2;2;0;D♯ G C♯ E;E♭ G D♭ E;E♭ D♭;2
+direct;153_Chopin;56;6;-5;2;2;2;0;A C F♯;B𝄫 C G♭;B𝄫 G♭;2
+direct;153_Chopin;188;6;-5;2;2;2;0;A C F♯;B𝄫 C G♭;B𝄫 G♭;2
+direct;153_Chopin;482;6;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;153_Chopin;639;6;-5;2;2;2;0;A C F♯;B𝄫 C G♭;B𝄫 G♭;2
+direct;153_Chopin;707;1;-5;2;2;2;0;A C A;B𝄫 C B𝄫;B𝄫 B𝄫;2
+direct;153_Chopin;771;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+global;153_Chopin;707;1;-5;2;2;2;0;A C A;B𝄫 C B𝄫;B𝄫 B𝄫;2
+global;153_Chopin;770;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+global;153_Chopin;770;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+global;153_Chopin;771;1;-5;2;2;2;0;A F A;B𝄫 F B𝄫;B𝄫 B𝄫;2
+direct;154_Chopin;97;5;4;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;154_Chopin;324;1;-5;2;2;2;2;C D♯ F♯ C;C E♭ G♭ C;E♭ G♭;2
+direct;154_Chopin;358;1;4;5;3;3;0;G B♭ E G;F𝄪 A♯ E F𝄪;F𝄪 A♯ F𝄪;3
+direct;154_Chopin;565;1;4;4;2;2;0;D F♯ G♯ D;C𝄪 F♯ G♯ C𝄪;C𝄪 C𝄪;2
+global;154_Chopin;28;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;28;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;30;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;30;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;44;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;44;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;46;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;46;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;97;5;4;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;154_Chopin;126;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;126;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;128;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;128;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;324;1;-5;2;2;2;3;C D♯ F♯ C;C E♭ G♭ C;E♭ G♭;2
+global;154_Chopin;358;1;4;4;2;2;0;G A♯ E G;F𝄪 A♯ E F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;386;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;386;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;388;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;388;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;154_Chopin;565;1;4;4;2;2;0;D F♯ G♯ D;C𝄪 F♯ G♯ C𝄪;C𝄪 C𝄪;2
+global;154_Chopin;571;5;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;155_Chopin;89;1;-5;2;2;2;2;C E♭ G♭;C D♯ F♯;D♯ F♯;2
+direct;155_Chopin;161;1;-5;2;2;2;0;A♭ C A♭;G♯ C G♯;G♯ G♯;2
+direct;155_Chopin;205;1;-2;2;2;2;0;G♭ B♭ G♭;F♯ B♭ F♯;F♯ F♯;2
+direct;155_Chopin;217;1;-2;2;2;2;2;A C E♭;A B♯ D♯;B♯ D♯;2
+global;155_Chopin;89;1;-5;2;2;2;2;C E♭ G♭;C D♯ F♯;D♯ F♯;2
+global;155_Chopin;156;1;-5;2;2;2;0;G D♭ G;A𝄫 D♭ A𝄫;A𝄫 A𝄫;2
+global;155_Chopin;156;1;-5;2;2;2;0;G D♭ G;A𝄫 D♭ A𝄫;A𝄫 A𝄫;2
+global;155_Chopin;161;1;-5;2;2;2;0;A♭ C A♭;G♯ C G♯;G♯ G♯;2
+global;155_Chopin;205;1;-2;2;2;2;0;G♭ B♭ G♭;F♯ B♭ F♯;F♯ F♯;2
+global;155_Chopin;217;1;-2;2;2;2;2;A C E♭;A B♯ D♯;B♯ D♯;2
+direct;156_Chopin;50;1;-6;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;156_Chopin;50;5;-6;4;3;3;0;B D;A𝄪 C𝄪;C♭ C𝄪;2
+direct;156_Chopin;57;1;-6;2;2;2;0;F♯ A F♯;G♭ A G♭;G♭ G♭;2
+direct;156_Chopin;240;1;-6;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;156_Chopin;240;5;-6;4;3;3;0;B D;A𝄪 C𝄪;C♭ C𝄪;2
+direct;156_Chopin;247;1;-6;2;2;2;0;F♯ A F♯;G♭ A G♭;G♭ G♭;2
+global;156_Chopin;32;5;-6;2;2;2;2;C♭ F;B E♯;B E♯;2
+global;156_Chopin;50;1;-6;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;156_Chopin;50;5;-6;4;3;3;0;B D;A𝄪 C𝄪;C♭ C𝄪;2
+global;156_Chopin;53;5;-6;2;2;2;0;A B E♭;B𝄫 C♭ E♭;B𝄫 C♭;2
+global;156_Chopin;54;5;-6;3;3;3;0;E A♭ B D;F♭ A♭ C♭ E𝄫;F♭ C♭ E𝄫;3
+global;156_Chopin;222;5;-6;2;2;2;2;C♭ F;B E♯;B E♯;2
+global;156_Chopin;240;1;-6;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;156_Chopin;240;5;-6;4;3;3;0;B D;A𝄪 C𝄪;C♭ C𝄪;2
+global;156_Chopin;243;5;-6;2;2;2;0;A B E♭;B𝄫 C♭ E♭;B𝄫 C♭;2
+global;156_Chopin;244;5;-6;3;3;3;0;E A♭ B D;F♭ A♭ C♭ E𝄫;F♭ C♭ E𝄫;3
+direct;158_Chopin;22;1;-5;2;2;2;0;E G D♭;F♭ A𝄫 D♭;F♭ A𝄫;2
+direct;158_Chopin;76;1;-5;2;2;2;0;E G D♭;F♭ A𝄫 D♭;F♭ A𝄫;2
+global;158_Chopin;22;1;-5;2;2;2;0;E G D♭;F♭ A𝄫 D♭;F♭ A𝄫;2
+global;158_Chopin;76;1;-5;2;2;2;0;E G D♭;F♭ A𝄫 D♭;F♭ A𝄫;2
+direct;162_Chopin;96;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;162_Chopin;96;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;163_Chopin;16;5;5;4;2;2;0;G A♯ E G;F𝄪 A♯ E F𝄪;F𝄪 F𝄪;2
+direct;163_Chopin;92;2;4;2;2;2;2;F♯ A D♯;G♭ A E♭;G♭ E♭;2
+global;163_Chopin;16;5;5;4;2;2;0;G A♯ E G;F𝄪 A♯ E F𝄪;F𝄪 F𝄪;2
+global;163_Chopin;16;5;5;4;2;2;0;G A♯ E G;F𝄪 A♯ E F𝄪;F𝄪 F𝄪;2
+global;163_Chopin;92;2;4;2;2;2;2;F♯ A D♯;G♭ A E♭;G♭ E♭;2
+direct;165_Debussy;25;4;-5;2;2;2;0;F;G𝄫;E♯;1
+direct;165_Debussy;26;4;-5;2;2;2;0;F;G𝄫;E♯;1
+global;165_Debussy;25;4;-5;2;2;2;0;F;G𝄫;E♯;1
+global;165_Debussy;26;4;-5;2;2;2;0;F;G𝄫;E♯;1
+global;165_Debussy;69;1;3;2;2;2;2;A♭ D♭ E;G♯ C♯ E;G♯ C♯;2
+direct;166_Debussy;52;1;0;2;2;2;2;E♭ G B E♭;D♯ G B D♯;D♯ D♯;2
+direct;166_Debussy;54;1;0;2;2;2;0;E♭ G B♭ E♭;D♯ G B♭ D♯;D♯ D♯;2
+direct;166_Debussy;131;5;0;2;2;2;2;E G♯ B♯;E A♭ C;A♭ C;2
+direct;166_Debussy;133;5;0;2;2;2;2;E G♯ B♯;E A♭ C;A♭ C;2
+global;166_Debussy;52;1;0;2;2;2;2;E♭ G B E♭;D♯ G B D♯;D♯ D♯;2
+global;166_Debussy;54;1;0;2;2;2;0;E♭ G B♭ E♭;D♯ G B♭ D♯;D♯ D♯;2
+direct;172_Haydn;47;5;0;2;2;2;2;F♯ C D♯;G♭ C E♭;G♭ E♭;2
+global;172_Haydn;47;5;0;2;2;2;2;F♯ C D♯;G♭ C E♭;G♭ E♭;2
+direct;175_Haydn;49;5;-3;2;2;2;2;E G A♯ C♯;E G B♭ D♭;B♭ D♭;2
+direct;180_Liszt;42;13;6;3;2;2;0;B F A;B E♯ G𝄪;E♯ G𝄪;2
+direct;180_Liszt;45;9;6;2;2;2;0;E;D𝄪;F♭;1
+direct;180_Liszt;62;13;6;3;2;2;0;B F A;B E♯ G𝄪;E♯ G𝄪;2
+global;180_Liszt;29;9;6;4;2;2;0;A E♯ A;G𝄪 E♯ G𝄪;G𝄪 G𝄪;2
+global;180_Liszt;45;9;6;2;2;2;0;E;D𝄪;F♭;1
+direct;181_Liszt;78;1;2;2;2;2;2;A B♯ D♯ A;A C E♭ A;C E♭;2
+direct;181_Liszt;80;1;2;2;2;2;2;A B♯ D♯ A;A C E♭ A;C E♭;2
+direct;181_Liszt;216;1;2;2;2;2;2;C♯ G A♯;D♭ G B♭;D♭ B♭;2
+direct;181_Liszt;225;5;2;2;2;2;3;E B♭ D♭;E A♯ C♯;A♯ C♯;2
+direct;181_Liszt;231;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;181_Liszt;279;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;181_Liszt;279;1;5;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+direct;181_Liszt;290;1;5;4;2;2;0;A D♯ A;G𝄪 D♯ G𝄪;G𝄪 G𝄪;2
+direct;181_Liszt;292;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;181_Liszt;130;1;2;2;2;2;0;C♯ E C♯;D♭ E D♭;D♭ D♭;2
+global;181_Liszt;225;5;2;2;2;2;3;E B♭ D♭;E A♯ C♯;A♯ C♯;2
+global;181_Liszt;231;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;181_Liszt;279;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;181_Liszt;279;1;5;4;2;2;0;A A;G𝄪 G𝄪;G𝄪 G𝄪;2
+global;181_Liszt;290;1;5;4;2;2;0;A D♯ A;G𝄪 D♯ G𝄪;G𝄪 G𝄪;2
+global;181_Liszt;292;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;182_Liszt;81;1;-5;2;2;2;3;D♯ F♯ C;E♭ G♭ C;E♭ G♭;2
+direct;182_Liszt;81;1;-5;2;2;2;3;D♯ F♯ C;E♭ G♭ C;E♭ G♭;2
+global;182_Liszt;73;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;182_Liszt;75;1;4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;182_Liszt;81;1;-5;2;2;2;3;D♯ F♯ C;E♭ G♭ C;E♭ G♭;2
+global;182_Liszt;81;1;-5;2;2;2;3;D♯ F♯ C;E♭ G♭ C;E♭ G♭;2
+direct;183_Liszt;64;5;-2;2;2;2;0;G♯ B♯ D♯ F♯;G♯ C E♭ F♯;C E♭;2
+direct;183_Liszt;87;1;-2;2;2;2;2;F♭ A♭ C;E G♯ C;E G♯;2
+direct;183_Liszt;126;5;6;1;2;2;0;E♯;F;G𝄫;1
+direct;183_Liszt;127;5;6;1;2;2;0;E♯;F;G𝄫;1
+direct;183_Liszt;128;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;183_Liszt;128;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;183_Liszt;133;1;6;2;2;2;0;E;D𝄪;F♭;1
+direct;183_Liszt;135;1;6;2;2;2;0;E;D𝄪;F♭;1
+global;183_Liszt;33;5;3;2;2;2;3;A♭ B D F;G♯ B D E♯;G♯ E♯;2
+global;183_Liszt;64;5;-2;2;2;2;0;A♭ C E♭ G♭;G♯ C E♭ F♯;G♯ F♯;2
+global;183_Liszt;126;5;6;1;2;2;0;E♯;F;G𝄫;1
+global;183_Liszt;133;1;6;2;2;2;0;E;D𝄪;F♭;1
+global;183_Liszt;135;1;6;2;2;2;0;E;D𝄪;F♭;1
+direct;184_Liszt;24;1;5;2;2;2;0;E;D𝄪;F♭;1
+direct;184_Liszt;79;5;5;4;3;3;0;G B♭ D♭;F𝄪 A♯ C♯;F𝄪 A♯ C♯;3
+direct;184_Liszt;109;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;109;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;115;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;117;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;117;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;184_Liszt;123;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;127;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;129;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;133;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;184_Liszt;133;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;133;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;184_Liszt;133;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;184_Liszt;134;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;184_Liszt;15;5;5;3;2;2;0;B D F;B C𝄪 E♯;C𝄪 E♯;2
+global;184_Liszt;15;5;5;3;2;2;0;B D F;B C𝄪 E♯;C𝄪 E♯;2
+global;184_Liszt;24;1;5;2;2;2;0;E;D𝄪;F♭;1
+global;184_Liszt;93;5;5;4;2;2;0;G D♯ G;F𝄪 D♯ F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;109;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;109;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;115;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;184_Liszt;115;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;184_Liszt;117;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;118;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;118;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;184_Liszt;119;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;128;5;5;4;2;2;0;G D♯ G;F𝄪 D♯ F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;128;5;5;4;2;2;0;G D♯ G;F𝄪 D♯ F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;128;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;133;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;184_Liszt;133;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;133;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;133;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;184_Liszt;134;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;184_Liszt;134;1;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;134;5;5;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;184_Liszt;134;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;185_Liszt;68;6;0;2;2;2;2;E♭ G♭ C;D♯ F♯ C;D♯ F♯;2
+direct;185_Liszt;70;6;0;2;2;2;2;E♭ G♭ C;D♯ F♯ C;D♯ F♯;2
+direct;185_Liszt;72;6;0;2;2;2;2;E♭ G♭ C;D♯ F♯ C;D♯ F♯;2
+direct;185_Liszt;74;6;0;2;2;2;2;E♭ G♭ C;D♯ F♯ C;D♯ F♯;2
+direct;189_Liszt;184;5;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;189_Liszt;184;1;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;189_Liszt;187;1;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;189_Liszt;187;5;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;189_Liszt;274;1;3;2;2;3;2;F C♭ F;E♯ B E♯;E♯ B E♯;3
+direct;189_Liszt;282;1;3;2;2;3;2;F C♭ F;E♯ B E♯;E♯ B E♯;3
+direct;189_Liszt;287;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+direct;189_Liszt;287;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+direct;189_Liszt;395;5;-5;2;2;2;2;D♯ F♯ A;E♭ G♭ A;E♭ G♭;2
+direct;189_Liszt;403;5;-5;2;2;2;2;D♯ F♯ A;E♭ G♭ A;E♭ G♭;2
+direct;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+direct;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+direct;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+direct;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+direct;189_Liszt;678;1;-2;2;2;2;2;B♭ F♭;A♯ E;A♯ E;2
+direct;189_Liszt;714;1;3;3;3;3;0;E♯ A♯ C♯ E♯;F B♭ C♯ F;F B♭ F;3
+direct;189_Liszt;718;1;3;3;3;3;0;E♯ A♯ C♯ E♯;F B♭ C♯ F;F B♭ F;3
+direct;189_Liszt;721;1;3;2;2;2;0;D♭ B♭ D♭;C♯ B♭ C♯;C♯ C♯;2
+direct;189_Liszt;747;5;3;2;2;2;2;F B F;E♯ B E♯;E♯ E♯;2
+direct;189_Liszt;783;5;3;3;2;2;0;C D♯ A;B♯ D♯ G𝄪;B♯ G𝄪;2
+direct;189_Liszt;785;5;3;2;2;2;2;B♯ D♯ G𝄪;C D♯ A;C A;2
+global;189_Liszt;184;5;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;189_Liszt;184;1;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;189_Liszt;187;1;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;189_Liszt;187;5;3;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;189_Liszt;274;1;3;2;2;2;2;F B F;E♯ B E♯;E♯ E♯;2
+global;189_Liszt;282;1;3;2;2;2;2;F B F;E♯ B E♯;E♯ E♯;2
+global;189_Liszt;287;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+global;189_Liszt;287;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+global;189_Liszt;288;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+global;189_Liszt;288;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+global;189_Liszt;288;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+global;189_Liszt;289;5;3;2;2;2;0;D♯ A♯ C♯;E♭ B♭ C♯;E♭ B♭;2
+global;189_Liszt;395;5;-5;2;2;2;2;D♯ F♯ A;E♭ G♭ A;E♭ G♭;2
+global;189_Liszt;395;5;-5;2;2;2;2;D♯ F♯ A;E♭ G♭ A;E♭ G♭;2
+global;189_Liszt;403;5;-5;2;2;2;2;D♯ F♯ A;E♭ G♭ A;E♭ G♭;2
+global;189_Liszt;403;5;-5;2;2;2;2;D♯ F♯ A;E♭ G♭ A;E♭ G♭;2
+global;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+global;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+global;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+global;189_Liszt;630;1;0;2;2;2;0;G;F𝄪;A𝄫;1
+global;189_Liszt;719;1;3;2;2;2;0;D♭ B♭ D♭;C♯ B♭ C♯;C♯ C♯;2
+global;189_Liszt;719;1;3;2;2;2;0;D♭ B♭ D♭;C♯ B♭ C♯;C♯ C♯;2
+global;189_Liszt;721;1;3;2;2;2;0;D♭ B♭ D♭;C♯ B♭ C♯;C♯ C♯;2
+global;189_Liszt;721;1;3;2;2;2;0;D♭ B♭ D♭;C♯ B♭ C♯;C♯ C♯;2
+global;189_Liszt;783;5;3;3;2;2;0;C D♯ A;B♯ D♯ G𝄪;B♯ G𝄪;2
+global;189_Liszt;783;5;3;3;2;2;0;C D♯ A;B♯ D♯ G𝄪;B♯ G𝄪;2
+global;189_Liszt;784;5;3;3;2;2;0;C D♯ A;B♯ D♯ G𝄪;B♯ G𝄪;2
+global;189_Liszt;784;5;3;3;2;2;0;C D♯ A;B♯ D♯ G𝄪;B♯ G𝄪;2
+global;189_Liszt;897;1;3;3;3;3;0;E♯ A♯ C♯ E♯;F B♭ C♯ F;F B♭ F;3
+global;189_Liszt;897;5;3;3;3;3;0;E♯ A♯ C♯ E♯;F B♭ C♯ F;F B♭ F;3
+direct;190_Liszt;24;1;2;2;2;2;2;F A C♯ F;E♯ A C♯ E♯;E♯ E♯;2
+direct;190_Liszt;26;5;2;2;2;2;2;G B♭ F♭ G;G A♯ E G;A♯ E;2
+direct;190_Liszt;103;1;2;2;2;2;2;A C E♭ G♭ A;A C D♯ F♯ A;D♯ F♯;2
+direct;190_Liszt;198;6;2;2;2;2;0;A;G𝄪;B𝄫;1
+direct;190_Liszt;213;1;2;6;4;4;0;D F A♭ D;C𝄪 E♯ G♯ C𝄪;C𝄪 E♯ G♯ C𝄪;4
+direct;190_Liszt;213;5;2;4;4;4;0;E E;D𝄪 D𝄪;F♭ F♭;2
+direct;190_Liszt;215;1;2;4;2;2;0;D E♯ G♯ D;C𝄪 E♯ G♯ C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;215;5;2;4;4;4;0;E E;D𝄪 D𝄪;F♭ F♭;2
+direct;190_Liszt;296;1;2;2;2;2;0;G;F𝄪;A𝄫;1
+direct;190_Liszt;296;5;2;2;2;2;0;G;F𝄪;A𝄫;1
+direct;190_Liszt;324;1;1;2;2;2;2;A E♭ G♭ C;A D♯ F♯ C;D♯ F♯;2
+direct;190_Liszt;326;1;1;2;2;2;2;A E♭ G♭ C;A D♯ F♯ C;D♯ F♯;2
+direct;190_Liszt;328;1;1;2;2;2;2;A E♭ G♭ C;A D♯ F♯ C;D♯ F♯;2
+direct;190_Liszt;361;1;3;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;373;5;6;2;2;2;2;G A♯ C♯ E;G B♭ D♭ E;B♭ D♭;2
+direct;190_Liszt;392;5;1;2;2;2;2;A C E♭ G♭ A;A C D♯ F♯ A;D♯ F♯;2
+direct;190_Liszt;397;1;1;2;2;3;2;D♭ E B♭ D♭;C♯ E A♯ C♯;C♯ A♯ C♯;3
+direct;190_Liszt;397;5;1;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;190_Liszt;397;5;1;3;3;3;3;D♭ E B♭ D♭;C♯ E A♯ C♯;C♯ A♯ C♯;3
+direct;190_Liszt;427;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;190_Liszt;428;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;190_Liszt;429;1;6;1;2;2;0;E♯;F;G𝄫;1
+direct;190_Liszt;442;5;6;4;3;3;0;D♭ G B♭;C♯ F𝄪 A♯;C♯ F𝄪 A♯;3
+direct;190_Liszt;518;1;0;2;2;2;2;D♭ G B♭;C♯ G A♯;C♯ A♯;2
+direct;190_Liszt;530;5;0;3;3;3;3;A♭ B F A♭;G♯ B E♯ G♯;G♯ E♯ G♯;3
+direct;190_Liszt;609;5;5;2;2;2;2;E B♭ D♭ E;E A♯ C♯ E;A♯ C♯;2
+direct;190_Liszt;618;1;5;3;2;2;0;E B♭ D;E A♯ C𝄪;A♯ C𝄪;2
+direct;190_Liszt;633;1;5;2;2;2;0;E;D𝄪;F♭;1
+direct;190_Liszt;636;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;642;7;5;5;4;4;0;A♭ D F B♭;G♯ C𝄪 E♯ A♯;G♯ C𝄪 E♯ A♯;4
+direct;190_Liszt;652;1;5;2;2;2;0;D;C𝄪;E𝄫;1
+direct;190_Liszt;657;1;5;2;2;2;0;D;C𝄪;E𝄫;1
+direct;190_Liszt;660;1;5;4;2;2;0;D G♯ D;C𝄪 G♯ C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;665;1;5;2;2;2;0;D;C𝄪;E𝄫;1
+direct;190_Liszt;686;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;688;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;694;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;696;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;190_Liszt;746;1;5;3;2;2;0;E B♭ D;E A♯ C𝄪;A♯ C𝄪;2
+global;190_Liszt;24;1;2;2;2;2;2;F A C♯ F;E♯ A C♯ E♯;E♯ E♯;2
+global;190_Liszt;198;6;2;2;2;2;0;A;G𝄪;B𝄫;1
+global;190_Liszt;213;1;2;5;3;3;0;D F G♯ D;C𝄪 E♯ G♯ C𝄪;C𝄪 E♯ C𝄪;3
+global;190_Liszt;213;5;2;4;4;4;0;E E;D𝄪 D𝄪;F♭ F♭;2
+global;190_Liszt;215;1;2;4;2;2;0;D E♯ G♯ D;C𝄪 E♯ G♯ C𝄪;C𝄪 C𝄪;2
+global;190_Liszt;215;5;2;4;4;4;0;E E;D𝄪 D𝄪;F♭ F♭;2
+global;190_Liszt;259;1;2;2;2;2;0;C♯ E♯ G♯;C♯ F A♭;F A♭;2
+global;190_Liszt;267;1;2;3;3;3;0;G♯ C♯ E♯ G♯;A♭ C♯ F A♭;A♭ F A♭;3
+global;190_Liszt;296;1;2;2;2;2;0;G;F𝄪;A𝄫;1
+global;190_Liszt;296;5;2;2;2;2;0;G;F𝄪;A𝄫;1
+global;190_Liszt;324;1;1;2;2;2;2;A E♭ G♭ C;A D♯ F♯ C;D♯ F♯;2
+global;190_Liszt;326;1;1;2;2;2;2;A E♭ G♭ C;A D♯ F♯ C;D♯ F♯;2
+global;190_Liszt;331;5;6;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;190_Liszt;361;1;3;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;190_Liszt;373;5;6;2;2;2;2;G A♯ C♯ E;G B♭ D♭ E;B♭ D♭;2
+global;190_Liszt;373;5;6;2;2;2;2;G A♯ C♯ E;G B♭ D♭ E;B♭ D♭;2
+global;190_Liszt;373;5;6;2;2;2;2;G A♯ C♯ E;G B♭ D♭ E;B♭ D♭;2
+global;190_Liszt;373;5;6;2;2;2;2;G A♯ C♯ E;G B♭ D♭ E;B♭ D♭;2
+global;190_Liszt;374;5;6;2;2;2;0;G♯ C F;A♭ C E♯;A♭ E♯;2
+global;190_Liszt;397;5;1;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;190_Liszt;427;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;190_Liszt;428;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;190_Liszt;429;1;6;1;2;2;0;E♯;F;G𝄫;1
+global;190_Liszt;429;5;6;2;2;2;2;C D♯ G♯;C E♭ A♭;E♭ A♭;2
+global;190_Liszt;438;5;6;3;2;2;0;G D♭;F𝄪 C♯;F𝄪 C♯;2
+global;190_Liszt;442;5;6;3;2;2;0;C♯ G B♭;C♯ F𝄪 A♯;F𝄪 A♯;2
+global;190_Liszt;518;1;0;2;2;2;2;D♭ G B♭;C♯ G A♯;C♯ A♯;2
+global;190_Liszt;530;5;0;3;3;4;3;A♭ C♭ F A♭;G♯ B E♯ G♯;G♯ B E♯ G♯;4
+global;190_Liszt;532;5;0;2;2;3;2;C♭ D A♭ C♭;B D G♯ B;B G♯ B;3
+global;190_Liszt;618;1;5;3;2;2;0;E B♭ D;E A♯ C𝄪;A♯ C𝄪;2
+global;190_Liszt;633;1;5;2;2;2;0;E;D𝄪;F♭;1
+global;190_Liszt;636;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;190_Liszt;652;1;5;2;2;2;0;D;C𝄪;E𝄫;1
+global;190_Liszt;660;1;5;4;2;2;0;D G♯ D;C𝄪 G♯ C𝄪;C𝄪 C𝄪;2
+global;190_Liszt;686;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;190_Liszt;688;1;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;190_Liszt;694;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;190_Liszt;696;5;5;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;191_Liszt;9;5;0;2;2;2;2;F♯ C E♭ F♯;G♭ C E♭ G♭;G♭ G♭;2
+direct;191_Liszt;10;5;0;2;2;2;3;E B♭ D♭ E;E A♯ C♯ E;A♯ C♯;2
+global;191_Liszt;10;5;0;2;2;2;3;E B♭ D♭ E;E A♯ C♯ E;A♯ C♯;2
+direct;192_Liszt;10;1;-4;4;4;4;0;G G;F𝄪 F𝄪;A𝄫 A𝄫;2
+direct;192_Liszt;11;2;-4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;192_Liszt;12;1;-4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;192_Liszt;12;6;-4;1;2;2;0;C;B♯;D𝄫;1
+direct;192_Liszt;37;1;-4;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;192_Liszt;39;1;-4;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+direct;192_Liszt;72;1;-4;2;2;2;0;B♭ F B♭;A♯ F A♯;A♯ A♯;2
+direct;192_Liszt;78;1;-4;2;2;2;2;F A♭ D;E♯ G♯ D;E♯ G♯;2
+direct;192_Liszt;80;1;-4;2;2;2;2;D F A♭ D;D E♯ G♯ D;E♯ G♯;2
+direct;192_Liszt;82;1;-4;2;2;2;2;D F A♭ D;D E♯ G♯ D;E♯ G♯;2
+direct;192_Liszt;84;1;-4;2;2;2;2;D F A♭ D;D E♯ G♯ D;E♯ G♯;2
+direct;192_Liszt;153;6;-4;2;2;2;2;D♯ F♯ A;E♭ G♭ A;E♭ G♭;2
+global;192_Liszt;10;1;-4;4;4;4;0;G G;F𝄪 F𝄪;A𝄫 A𝄫;2
+global;192_Liszt;11;2;-4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;192_Liszt;12;1;-4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;192_Liszt;12;6;-4;1;2;2;0;C;B♯;D𝄫;1
+global;192_Liszt;37;1;-4;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;192_Liszt;39;1;-4;4;2;2;0;D D;C𝄪 C𝄪;C𝄪 C𝄪;2
+global;192_Liszt;72;1;-4;2;2;2;0;B♭ F B♭;A♯ F A♯;A♯ A♯;2
+global;192_Liszt;78;1;-4;2;2;2;2;F A♭ D;E♯ G♯ D;E♯ G♯;2
+global;192_Liszt;79;1;-4;3;3;3;3;G♭ B𝄫 C;F♯ A B♯;F♯ A B♯;3
+global;192_Liszt;80;1;-4;2;2;2;2;D F A♭ D;D E♯ G♯ D;E♯ G♯;2
+global;192_Liszt;81;1;-4;2;2;3;2;C G♭ C;B♯ F♯ B♯;B♯ F♯ B♯;3
+global;192_Liszt;82;1;-4;2;2;2;2;D F A♭ D;D E♯ G♯ D;E♯ G♯;2
+global;192_Liszt;83;1;-4;2;2;3;2;C G♭ C;B♯ F♯ B♯;B♯ F♯ B♯;3
+global;192_Liszt;84;1;-4;2;2;2;2;D F A♭ D;D E♯ G♯ D;E♯ G♯;2
+global;192_Liszt;85;1;-4;2;2;3;2;C G♭ C;B♯ F♯ B♯;B♯ F♯ B♯;3
+direct;193_Liszt;10;5;-5;2;2;2;0;A E G;B𝄫 F♭ G;B𝄫 F♭;2
+direct;193_Liszt;12;5;-5;2;2;2;0;A E G;B𝄫 F♭ G;B𝄫 F♭;2
+direct;193_Liszt;29;5;-5;2;2;2;0;F♭ G D♭ G;F♭ A𝄫 D♭ A𝄫;A𝄫 A𝄫;2
+direct;193_Liszt;31;5;4;5;4;4;0;A♭ D F C♭;G♯ C𝄪 E♯ B;G♯ C𝄪 E♯ B;4
+direct;193_Liszt;33;5;4;3;2;2;0;D F G♯ B;C𝄪 E♯ G♯ B;C𝄪 E♯;2
+direct;193_Liszt;104;1;-5;2;2;2;0;F♭ A♭ F♭;E A♭ E;E E;2
+direct;193_Liszt;104;1;-5;2;2;2;0;F♭ A♭ F♭;E A♭ E;E E;2
+direct;193_Liszt;107;5;-5;2;2;2;0;A E♭ G♭ A;B𝄫 E♭ G♭ B𝄫;B𝄫 B𝄫;2
+direct;193_Liszt;109;5;-5;2;2;2;0;A E♭ G♭ A;B𝄫 E♭ G♭ B𝄫;B𝄫 B𝄫;2
+direct;193_Liszt;116;1;-5;3;3;3;0;A B D F A;B𝄫 C♭ D F B𝄫;B𝄫 C♭ B𝄫;3
+direct;193_Liszt;143;1;-5;2;2;2;0;F♯ A D;G♭ B𝄫 D;G♭ B𝄫;2
+global;193_Liszt;5;1;-5;4;4;4;0;D♯ F♯ A B♯;E♭ G♭ B𝄫 C;E♭ G♭ B𝄫 C;4
+global;193_Liszt;6;1;-5;4;4;4;0;B♯ F♯ A D♯;C G♭ B𝄫 E♭;C G♭ B𝄫 E♭;4
+global;193_Liszt;8;1;-5;2;2;2;0;A E♭ F♯ E♭;B𝄫 E♭ G♭ E♭;B𝄫 G♭;2
+global;193_Liszt;10;5;-5;2;2;2;0;A E G;B𝄫 F♭ G;B𝄫 F♭;2
+global;193_Liszt;12;5;-5;2;2;2;0;A E G;B𝄫 F♭ G;B𝄫 F♭;2
+global;193_Liszt;29;5;-5;2;2;2;0;F♭ G D♭ G;F♭ A𝄫 D♭ A𝄫;A𝄫 A𝄫;2
+global;193_Liszt;31;5;4;4;3;3;0;A♭ D F B;G♯ C𝄪 E♯ B;G♯ C𝄪 E♯;3
+global;193_Liszt;33;5;4;5;4;4;0;C D F A♭;B♯ C𝄪 E♯ G♯;B♯ C𝄪 E♯ G♯;4
+global;193_Liszt;33;5;4;2;2;2;2;A C G♭;A B♯ F♯;B♯ F♯;2
+global;193_Liszt;76;2;4;2;2;2;2;F C♭;E♯ B;E♯ B;2
+global;193_Liszt;104;1;-5;2;2;2;0;F♭ A♭ F♭;E A♭ E;E E;2
+global;193_Liszt;104;1;-5;2;2;2;0;F♭ A♭ F♭;E A♭ E;E E;2
+global;193_Liszt;107;5;-5;2;2;2;0;A E♭ G♭ A;B𝄫 E♭ G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;107;5;-5;2;2;2;0;A E♭ G♭ A;B𝄫 E♭ G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;107;5;-5;2;2;2;0;A E♭ A;B𝄫 E♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;109;5;-5;2;2;2;0;A E♭ G♭ A;B𝄫 E♭ G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;109;5;-5;2;2;2;0;A E♭ G♭ A;B𝄫 E♭ G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;109;5;-5;2;2;2;0;A E♭ A;B𝄫 E♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;116;1;-5;3;3;3;0;A B D F A;B𝄫 C♭ D F B𝄫;B𝄫 C♭ B𝄫;3
+global;193_Liszt;117;1;-5;2;2;2;0;A G♭ A;B𝄫 G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;117;1;-5;2;2;2;0;A C G♭ A;B𝄫 C G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;117;5;-5;3;3;3;0;A C F♯ A;B𝄫 C G♭ B𝄫;B𝄫 G♭ B𝄫;3
+global;193_Liszt;117;1;-5;2;2;2;0;A D♭ G♭ A;B𝄫 D♭ G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;117;5;-5;4;4;4;0;C♯ E♯ A C♯;D♭ F B𝄫 D♭;D♭ F B𝄫 D♭;4
+global;193_Liszt;117;1;-5;2;2;2;0;A G♭ A;B𝄫 G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;117;1;-5;2;2;2;0;A D♭ G♭ A;B𝄫 D♭ G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;118;1;-5;3;3;3;0;A D G♭ A;B𝄫 E𝄫 G♭ B𝄫;B𝄫 E𝄫 B𝄫;3
+global;193_Liszt;118;5;-5;4;4;4;0;F♯ G♯ D F♯;G♭ A♭ E𝄫 G♭;G♭ A♭ E𝄫 G♭;4
+global;193_Liszt;118;1;-5;2;2;2;0;G♭ A D G♭;G♭ B𝄫 E𝄫 G♭;B𝄫 E𝄫;2
+global;193_Liszt;118;1;-5;3;3;3;0;D F A D;E𝄫 F B𝄫 E𝄫;E𝄫 B𝄫 E𝄫;3
+global;193_Liszt;118;5;-5;3;3;3;0;D F A D;E𝄫 F B𝄫 E𝄫;E𝄫 B𝄫 E𝄫;3
+global;193_Liszt;118;1;-5;3;3;3;0;D G♭ A D;E𝄫 G♭ B𝄫 E𝄫;E𝄫 B𝄫 E𝄫;3
+global;193_Liszt;118;1;-5;2;2;2;0;A G♭ A;B𝄫 G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;118;1;-5;2;2;2;0;A D♭ G♭ A;B𝄫 D♭ G♭ B𝄫;B𝄫 B𝄫;2
+global;193_Liszt;118;1;-5;3;3;3;0;A D G♭ A;B𝄫 E𝄫 G♭ B𝄫;B𝄫 E𝄫 B𝄫;3
+global;193_Liszt;118;1;-5;2;2;2;0;G♭ A D G♭;G♭ B𝄫 E𝄫 G♭;B𝄫 E𝄫;2
+global;193_Liszt;118;1;-5;2;2;2;0;G♭ A D G♭;G♭ B𝄫 E𝄫 G♭;B𝄫 E𝄫;2
+global;193_Liszt;140;1;-5;2;2;2;0;D G♭ A;E𝄫 G♭ B𝄫;E𝄫 B𝄫;2
+global;193_Liszt;142;1;-5;2;2;2;0;F♯ A D;G♭ B𝄫 D;G♭ B𝄫;2
+global;193_Liszt;142;1;-5;2;2;2;0;F♯ A E♭;G♭ B𝄫 E♭;G♭ B𝄫;2
+global;194_Liszt;76;2;-1;2;2;2;0;F A♭ B D;F A♭ C♭ E𝄫;C♭ E𝄫;2
+direct;195_Liszt;2;10;-1;2;2;2;2;D♯ A B♯ F♯;E♭ A C F♯;E♭ C;2
+direct;195_Liszt;3;10;-1;2;2;2;2;D A♭ C♭ F;D G♯ B F;G♯ B;2
+direct;195_Liszt;19;1;-1;2;2;2;0;E♯ G♯ E♯;F G♯ F;F F;2
+direct;195_Liszt;23;1;-1;2;2;2;0;E♯ G♯ E♯;F G♯ F;F F;2
+direct;195_Liszt;96;9;-2;4;4;4;0;A♭ D F;G♯ C𝄪 E♯;G♯ E𝄫 E♯;3
+direct;195_Liszt;100;9;-2;2;2;2;2;G♯ D E♯;A♭ D F;A♭ F;2
+direct;195_Liszt;102;5;-2;2;2;2;0;G♭ B♭ E♭;F♯ B♭ D♯;F♯ D♯;2
+direct;195_Liszt;129;5;-1;2;2;2;0;E♯ G♯ E♯;F G♯ F;F F;2
+direct;195_Liszt;133;5;-1;2;2;2;0;E♯ G♯ E♯;F G♯ F;F F;2
+direct;195_Liszt;151;6;-1;2;2;3;2;F♯ B♯ F♯;G♭ C G♭;G♭ C G♭;3
+direct;195_Liszt;153;9;-1;2;2;2;2;B♭ E B♭;A♯ E A♯;A♯ A♯;2
+direct;195_Liszt;180;5;-1;2;2;2;2;F A♭ C♭ F;F G♯ B F;G♯ B;2
+global;195_Liszt;2;10;-1;2;2;2;2;D♯ A B♯ F♯;E♭ A C F♯;E♭ C;2
+global;195_Liszt;3;10;-1;2;2;2;2;B♯ F♯ A D♯;C F♯ A E♭;C E♭;2
+global;195_Liszt;3;10;-1;2;2;2;2;D A♭ C♭ F;D G♯ B F;G♯ B;2
+global;195_Liszt;96;9;-2;4;4;4;0;A♭ D F;G♯ C𝄪 E♯;G♯ E𝄫 E♯;3
+global;195_Liszt;96;9;-2;4;3;3;0;A♭ D F;G♯ C𝄪 E♯;G♯ C𝄪 E♯;3
+global;195_Liszt;98;9;-2;4;3;3;0;A♭ D F;G♯ C𝄪 E♯;G♯ C𝄪 E♯;3
+global;195_Liszt;98;9;-2;4;3;3;0;A♭ D F;G♯ C𝄪 E♯;G♯ C𝄪 E♯;3
+global;195_Liszt;102;5;-2;2;2;2;0;G♭ B♭ E♭;F♯ B♭ D♯;F♯ D♯;2
+global;195_Liszt;151;6;-1;2;2;2;2;F♯ C F♯;G♭ C G♭;G♭ G♭;2
+global;195_Liszt;153;9;-1;2;2;2;2;B♭ E B♭;A♯ E A♯;A♯ A♯;2
+global;195_Liszt;182;10;-1;2;2;2;2;D C♭ A♭;D B G♯;B G♯;2
+direct;196_Liszt;82;1;3;2;2;2;0;E G;E F𝄪;A𝄫;1
+direct;196_Liszt;97;1;-2;2;2;2;0;A;G𝄪;B𝄫;1
+direct;196_Liszt;97;2;-2;2;2;2;0;A;G𝄪;B𝄫;1
+direct;196_Liszt;110;1;-2;2;2;2;2;B♯ D♯ A;C E♭ A;C E♭;2
+direct;196_Liszt;119;1;-2;2;2;2;2;F A♭ D;E♯ G♯ D;E♯ G♯;2
+direct;196_Liszt;119;1;-2;2;2;2;0;F A♭ C;E♯ G♯ C;E♯ G♯;2
+global;196_Liszt;82;1;3;2;2;2;0;E G;E F𝄪;A𝄫;1
+global;196_Liszt;97;1;-2;2;2;2;0;A;G𝄪;B𝄫;1
+global;196_Liszt;97;2;-2;2;2;2;0;A;G𝄪;B𝄫;1
+global;196_Liszt;109;5;-2;2;2;3;2;B♭ D♭ F♭;A♯ C♯ E;A♯ C♯ E;3
+global;196_Liszt;109;5;-2;2;2;3;2;E♭ G♭ B𝄫;D♯ F♯ A;D♯ F♯ A;3
+global;196_Liszt;119;1;-2;2;2;2;2;F A♭ D;E♯ G♯ D;E♯ G♯;2
+global;196_Liszt;119;1;-2;2;2;2;0;F A♭ C;E♯ G♯ C;E♯ G♯;2
+direct;197_Liszt;6;6;-4;2;2;2;0;G C♯ E;F𝄪 C♯ E;A𝄫;1
+direct;197_Liszt;6;1;-4;2;2;2;0;G A♯ E;F𝄪 A♯ E;A𝄫;1
+direct;197_Liszt;70;5;-5;2;2;2;0;G;F𝄪;A𝄫;1
+direct;197_Liszt;73;5;-5;2;2;2;0;G;F𝄪;A𝄫;1
+direct;197_Liszt;74;6;-5;2;2;2;2;B♭ C♯ E;B♭ D♭ F♭;D♭ F♭;2
+direct;197_Liszt;93;1;-4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+global;197_Liszt;6;6;-4;2;2;2;0;G C♯ E;F𝄪 C♯ E;A𝄫;1
+global;197_Liszt;6;1;-4;3;3;3;0;G B♭ E;F𝄪 A♯ E;A𝄫 A♯;2
+global;197_Liszt;6;1;-4;3;2;2;0;G B♭ E;F𝄪 A♯ E;F𝄪 A♯;2
+global;197_Liszt;70;5;-5;2;2;2;0;G;F𝄪;A𝄫;1
+global;197_Liszt;73;5;-5;2;2;2;0;G;F𝄪;A𝄫;1
+global;197_Liszt;93;1;-4;4;2;2;0;G G;F𝄪 F𝄪;F𝄪 F𝄪;2
+direct;204_Prokofiev;36;5;-1;2;2;2;0;G♯ A♯ D♯;G♯ B♭ E♭;B♭ E♭;2
+direct;204_Prokofiev;39;5;-1;2;2;2;0;B F♯ A♯;B G♭ B♭;G♭ B♭;2
+direct;204_Prokofiev;91;1;-1;2;2;2;0;F♯ A♯ E;G♭ B♭ E;G♭ B♭;2
+direct;204_Prokofiev;92;1;-1;2;2;2;0;F♯ A♯ E;G♭ B♭ E;G♭ B♭;2
+direct;204_Prokofiev;92;1;-1;2;2;2;2;G♭ B♭ D;F♯ A♯ D;F♯ A♯;2
+direct;204_Prokofiev;171;1;-1;2;2;2;0;C♭ E♭ F;B D♯ F;B D♯;2
+direct;204_Prokofiev;187;1;-1;2;2;2;0;G♯ B♯ F♯;A♭ C F♯;A♭ C;2
+direct;204_Prokofiev;188;1;-1;2;2;2;0;G♯ B♯ F♯;A♭ C F♯;A♭ C;2
+direct;204_Prokofiev;188;1;-1;2;2;2;2;A♭ C E;G♯ B♯ E;G♯ B♯;2
+global;204_Prokofiev;36;5;-1;2;2;2;0;A♭ C A♭;G♯ C G♯;G♯ G♯;2
+global;204_Prokofiev;36;5;-1;2;2;2;0;A♭ B♭ F♭;G♯ B♭ E;G♯ E;2
+global;204_Prokofiev;39;5;-1;2;2;2;0;B F♯ A♯;B G♭ B♭;G♭ B♭;2
+global;204_Prokofiev;91;1;-1;2;2;2;0;F♯ A♯ E;G♭ B♭ E;G♭ B♭;2
+global;204_Prokofiev;92;1;-1;2;2;2;0;F♯ A♯ E;G♭ B♭ E;G♭ B♭;2
+global;204_Prokofiev;92;1;-1;2;2;2;2;G♭ B♭ D;F♯ A♯ D;F♯ A♯;2
+global;204_Prokofiev;170;1;-1;2;2;2;2;E♭ G♭ A;D♯ F♯ A;D♯ F♯;2
+global;204_Prokofiev;172;1;-1;2;2;2;2;C♯ F B♭;C♯ E♯ A♯;E♯ A♯;2
+global;204_Prokofiev;188;1;-1;2;2;2;2;A♭ C E;G♯ B♯ E;G♯ B♯;2
+direct;205_Rachmaninoff;51;1;2;2;2;2;0;B♭ D G B♭;A♯ D G A♯;A♯ A♯;2
+global;205_Rachmaninoff;51;1;2;2;2;2;0;B♭ D G B♭;A♯ D G A♯;A♯ A♯;2
+direct;210_Ravel;33;1;3;2;2;2;3;E B♭ D♭;E A♯ C♯;A♯ C♯;2
+direct;210_Ravel;37;1;3;2;2;2;3;A♯ D E♯ B;B♭ D F B;B♭ F;2
+global;210_Ravel;48;1;3;4;3;3;0;C E G C;B♯ E F𝄪 B♯;B♯ F𝄪 B♯;3
+direct;211_Ravel;2;1;-1;2;2;2;2;A♭ C♭ G;G♯ B G;G♯ B;2
+direct;211_Ravel;4;1;-1;2;2;2;2;A♭ C♭ G;G♯ B G;G♯ B;2
+direct;211_Ravel;31;1;-1;3;3;3;0;G♭ C♭ E♭ G♭;F♯ B E♭ F♯;F♯ B F♯;3
+direct;211_Ravel;31;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+direct;211_Ravel;31;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+direct;211_Ravel;32;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+direct;211_Ravel;32;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+direct;211_Ravel;32;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+direct;211_Ravel;52;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+direct;211_Ravel;54;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+direct;211_Ravel;105;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+direct;211_Ravel;133;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+direct;211_Ravel;157;5;2;2;2;2;0;E♭ G B♭;D♯ G A♯;D♯ A♯;2
+direct;211_Ravel;160;5;2;2;2;2;0;E♭ G B♭;D♯ G A♯;D♯ A♯;2
+direct;211_Ravel;166;1;0;2;2;2;0;E F♯ C♯;E G♭ D♭;G♭ D♭;2
+direct;211_Ravel;170;1;0;2;2;2;0;A;G𝄪;B𝄫;1
+direct;211_Ravel;185;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+direct;211_Ravel;187;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+direct;211_Ravel;190;4;2;2;2;2;2;F B F;E♯ B E♯;E♯ E♯;2
+direct;211_Ravel;226;4;2;2;2;2;2;B♭ D♭ G;A♯ C♯ G;A♯ C♯;2
+global;211_Ravel;2;1;-1;2;2;2;2;A♭ C♭ G;G♯ B G;G♯ B;2
+global;211_Ravel;4;1;-1;2;2;2;2;A♭ C♭ G;G♯ B G;G♯ B;2
+global;211_Ravel;31;1;-1;2;2;2;0;G♭ B E♭ G♭;F♯ B E♭ F♯;F♯ F♯;2
+global;211_Ravel;31;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+global;211_Ravel;31;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+global;211_Ravel;32;1;-1;2;2;2;0;G♭ B E♭ G♭;F♯ B E♭ F♯;F♯ F♯;2
+global;211_Ravel;32;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+global;211_Ravel;32;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+global;211_Ravel;32;4;-1;2;2;2;0;G♭ C♭ E♭;F♯ B E♭;F♯ B;2
+global;211_Ravel;52;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+global;211_Ravel;54;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+global;211_Ravel;101;1;2;2;2;2;2;B♭ D♭ E A;A♯ C♯ E A;A♯ C♯;2
+global;211_Ravel;105;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;105;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;105;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;106;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;106;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;106;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;107;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;107;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;107;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;108;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;108;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;108;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;109;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;109;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;109;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;110;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;110;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;110;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;111;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;111;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;111;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;112;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;112;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;112;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;113;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;113;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;113;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;114;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;114;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;114;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;115;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;115;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;115;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;116;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;116;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;116;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;117;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;117;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;117;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;118;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;118;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;118;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;133;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;133;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;133;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;134;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;134;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;134;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;135;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;135;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;135;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;136;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;136;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;136;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;137;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;137;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;137;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;138;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;138;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;138;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;140;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;140;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;140;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;141;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;141;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;141;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;142;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;142;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;142;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;143;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;143;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;143;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;144;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;144;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;144;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;145;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;145;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;145;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;146;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;146;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;146;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;147;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;147;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;147;1;2;2;2;2;0;F G F G;E♯ G E♯ G;E♯ E♯;2
+global;211_Ravel;159;5;2;2;2;2;0;E♭ G B♭;D♯ G A♯;D♯ A♯;2
+global;211_Ravel;160;5;2;2;2;2;0;E♭ G B♭;D♯ G A♯;D♯ A♯;2
+global;211_Ravel;166;1;0;2;2;2;0;E F♯ C♯;E G♭ D♭;G♭ D♭;2
+global;211_Ravel;167;1;0;2;2;2;0;E F♯ C♯;E G♭ D♭;G♭ D♭;2
+global;211_Ravel;170;1;0;2;2;2;0;A;G𝄪;B𝄫;1
+global;211_Ravel;171;1;0;2;2;2;0;A;G𝄪;B𝄫;1
+global;211_Ravel;185;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+global;211_Ravel;187;4;4;2;2;2;2;C F♯ C;B♯ F♯ B♯;B♯ B♯;2
+global;211_Ravel;190;4;2;2;2;2;2;F B F;E♯ B E♯;E♯ E♯;2
+global;211_Ravel;226;4;2;2;2;2;2;B♭ D♭ G;A♯ C♯ G;A♯ C♯;2
+global;211_Ravel;226;4;2;2;2;2;2;B♭ D♭ G;A♯ C♯ G;A♯ C♯;2
+global;212_Ravel;57;1;1;2;2;2;0;D♯ B D♯;E♭ B E♭;E♭ E♭;2
+global;214_Schubert;281;4;-3;2;2;2;0;D♯ A B;E♭ A C♭;E♭ C♭;2
+global;214_Schubert;282;4;-3;2;2;2;0;D♯ A B;E♭ A C♭;E♭ C♭;2
+global;214_Schubert;282;4;-3;2;2;2;0;D♯ A B;E♭ A C♭;E♭ C♭;2
+direct;216_Schubert;25;1;-4;2;2;2;2;B♭ D♭ G;A♯ C♯ G;A♯ C♯;2
+global;216_Schubert;25;1;-4;2;2;2;2;B♭ D♭ G;A♯ C♯ G;A♯ C♯;2
+global;216_Schubert;25;1;-4;2;2;2;2;B♭ D♭ G;A♯ C♯ G;A♯ C♯;2
+global;216_Schubert;117;2;4;3;2;2;0;D A♭;C𝄪 G♯;C𝄪 G♯;2
+global;216_Schubert;117;2;4;3;2;2;0;D A♭;C𝄪 G♯;C𝄪 G♯;2
+global;216_Schubert;117;2;4;3;2;2;0;D A♭;C𝄪 G♯;C𝄪 G♯;2
+global;216_Schubert;118;2;4;3;2;2;0;D A♭;C𝄪 G♯;C𝄪 G♯;2
+global;216_Schubert;118;2;4;3;2;2;0;D A♭;C𝄪 G♯;C𝄪 G♯;2
+global;216_Schubert;197;1;-4;2;2;2;2;B♭ D♭ G;A♯ C♯ G;A♯ C♯;2
+direct;225_Schubert;54;1;2;2;2;2;0;B♭ D G B♭;A♯ D G A♯;A♯ A♯;2
+global;225_Schubert;54;1;2;2;2;2;0;B♭ D G B♭;A♯ D G A♯;A♯ A♯;2
+direct;227_Schubert;6;1;0;2;2;2;0;E♭ G C E♭;D♯ G C D♯;D♯ D♯;2
+direct;227_Schubert;23;1;0;2;2;2;0;E♭ G C E♭;D♯ G C D♯;D♯ D♯;2
+direct;227_Schubert;167;1;0;2;2;2;2;A♭ B D A♭;G♯ B D G♯;G♯ G♯;2
+direct;227_Schubert;167;5;0;2;2;2;2;F B D F;E♯ B D E♯;E♯ E♯;2
+direct;227_Schubert;204;6;4;2;2;2;0;B;A𝄪;C♭;1
+direct;227_Schubert;204;6;4;2;2;2;0;B;A𝄪;C♭;1
+direct;227_Schubert;209;1;4;4;2;2;0;G C♯ D♯ G;F𝄪 C♯ D♯ F𝄪;F𝄪 F𝄪;2
+direct;227_Schubert;555;1;0;2;2;3;2;B♭ D♭ E B♭;A♯ C♯ E A♯;A♯ C♯ A♯;3
+direct;227_Schubert;558;1;0;2;2;3;2;C E♭ F♯ C;B♯ D♯ F♯ B♯;B♯ D♯ B♯;3
+direct;227_Schubert;626;1;0;2;2;2;0;D♯ F♯ D♯;E♭ F♯ E♭;E♭ E♭;2
+direct;227_Schubert;626;1;0;2;2;2;0;D♯ F♯ D♯;E♭ F♯ E♭;E♭ E♭;2
+direct;227_Schubert;698;1;0;2;2;2;2;D♭ E G D♭;C♯ E G C♯;C♯ C♯;2
+direct;227_Schubert;699;1;0;2;2;2;2;E♭ F♯ A E♭;D♯ F♯ A D♯;D♯ D♯;2
+global;227_Schubert;6;1;0;2;2;2;0;E♭ G C E♭;D♯ G C D♯;D♯ D♯;2
+global;227_Schubert;23;1;0;2;2;2;0;E♭ G C E♭;D♯ G C D♯;D♯ D♯;2
+global;227_Schubert;204;6;4;2;2;2;0;B;A𝄪;C♭;1
+global;227_Schubert;204;6;4;2;2;2;0;B;A𝄪;C♭;1
+global;227_Schubert;540;1;0;2;2;3;2;G♭ D♭ E G♭;F♯ C♯ E F♯;F♯ C♯ F♯;3
+global;227_Schubert;540;1;0;2;2;3;2;G♭ D♭ E G♭;F♯ C♯ E F♯;F♯ C♯ F♯;3
+global;227_Schubert;540;1;0;2;2;3;2;G♭ D♭ E G♭;F♯ C♯ E F♯;F♯ C♯ F♯;3
+global;227_Schubert;555;1;0;2;2;2;2;B♭ C♯ E B♭;A♯ C♯ E A♯;A♯ A♯;2
+global;227_Schubert;558;1;0;2;2;2;2;C D♯ F♯ C;B♯ D♯ F♯ B♯;B♯ B♯;2
+global;227_Schubert;696;1;0;2;2;2;2;A♭ B D A♭;G♯ B D G♯;G♯ G♯;2
+global;227_Schubert;699;1;0;2;2;2;2;E♭ F♯ A E♭;D♯ F♯ A D♯;D♯ D♯;2
+global;240_Scriabin;16;1;-5;2;2;2;2;G D♭ F♭;G C♯ E;C♯ E;2

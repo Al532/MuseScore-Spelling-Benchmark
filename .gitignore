@@ -14,3 +14,9 @@ valid/Validation.csv
 clean/
 *.pdf
 Choral.png
+valid/actuel/*.in
+valid/actuel/*.res
+valid/actuel/*.audit
+valid/actuel/buildlog
+valid/actuel/compare
+valid/actuel/*.csv

@@ -2,6 +2,21 @@
 
 Ce banc compare la graphie des notes proposées par MuseScore 4.7.8, le [fork MIDI Workflow](https://github.com/Al532/MuseScore-MIDI-Workflow/tree/74d3e22e6f08cb33e9506b9263e04dbf23bc48ff) et deux variantes expérimentales. Il rejoue les attaques du MusicXML avec des extraits de moteur C++ autonomes. La simulation ne nécessite ni Qt ni installation de MuseScore.
 
+## Fork actuel · cycle J contextuel
+
+Le [moteur faa7182](https://github.com/Al532/MuseScore-MIDI-Workflow/tree/faa71829dc6ef3ace8174adf26f5bfc13a79c05c) est mesuré séparément des quatre catégories historiques. Sur les **220 partitions piano** (574 552 attaques), voici les appuis simulés pour retrouver les graphies du MusicXML. Les deux colonnes utilisent les mêmes notes de départ. Seul le classement des alternatives de note individuelle change.
+
+| Preset | Étape | Écarts par note | J avant | J après | Gain |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Classic | Saisie | 15 292 | 14 034 | 13 116 | 6,54 % |
+| Classic | Après Optimize | 20 211 | 17 938 | 16 842 | 6,11 % |
+| Modern | Saisie | 17 324 | 16 379 | 14 954 | 8,70 % |
+| Modern | Après Optimize | 28 282 | 25 520 | 23 354 | 8,49 % |
+
+[Protocole et analyse des corrections en plusieurs appuis](valid/actuel/README.md) · [Bilan par lot et compositeur](references/faa7182/Bilan-J.csv) · [Résultats par partition](references/faa7182/Appuis-J.csv) · [Détail Classic](references/faa7182/Classic.csv)
+
+La commande `bash valid/relancer.sh` exécute aussi cette catégorie. Pour la lancer seule, utiliser `bash valid/actuel/run.sh` après vérification du corpus.
+
 ## Reproduire les mesures
 
 Sous Linux, avec Python 3.10 ou supérieur, pip, curl, Bash et g++ compatible C++17, depuis la racine du dépôt :

@@ -8,3 +8,4 @@ g++ -std=c++17 -O3 validate.cpp moteur/model.cpp -o val
 python3 inputs.py >buildlog
 printf '%s\n' *.in | xargs -P 5 -n1 sh -c './val "$0" > "${0%.in}.out"'
 python3 stats.py > bilan
+bash actuel/run.sh
